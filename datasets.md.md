@@ -12,7 +12,7 @@ Submitted by  | The Arctic University of Norway
 
 * [Paper](https://pubmed.ncbi.nlm.nih.gov/30505830/)
 * Project with [220 samples](https://www.ncbi.nlm.nih.gov/sra?linkname=bioproject_sra_all&from_uid=898628)
-* [CSV list](pingu-list.md)
+* [TSV samplesheet](https://raw.githubusercontent.com/quadram-institute-bioscience/biobackery-2024/main/datasets/pingu.tsv)
 
 ### Cameroon (Lokmer 2019)
 
@@ -26,6 +26,6 @@ Submitted by  |
  
 * [Paper](https://pubmed.ncbi.nlm.nih.gov/30726303/)
 * Project with [57 samples](https://www.ebi.ac.uk/ena/browser/view/PRJEB27005)
-* [CSV list](lokmer-list.md)
+* [CSV samplesheet](https://raw.githubusercontent.com/quadram-institute-bioscience/biobackery-2024/main/datasets/lokmer.csv)
 
  
