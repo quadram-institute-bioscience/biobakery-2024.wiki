@@ -111,4 +111,8 @@ We provide a script to generate a table starting from a set of JSON files:
 | ERR2619717   | 6.1883e+07  |   6.18637e+07 |              0.031 |
 | ERR2619716   | 4.72405e+07 |   4.72256e+07 |              0.031 |
 | ERR2619712   | 4.1783e+07  |   4.17741e+07 |              0.021 |
- 
+
+
+## NBI HPC
+
+* See [Running Hostile in the HPC](Hostile_HPC.md)
