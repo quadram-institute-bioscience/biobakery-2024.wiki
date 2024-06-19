@@ -28,7 +28,7 @@ hostile fetch --name human-t2t-hla.argos-bacteria-985_rs-viral-202401_ml-phage-2
 
 ## Clean one sample
 
-The sintax is straighforward. Here for clarity we split the single command across multiple lines!
+The syntax is straightforward. Here for clarity, we split the single command across multiple lines!
 
 ```bash
 hostile clean \
@@ -36,6 +36,35 @@ hostile clean \
   --threads 8 --out-dir reads/ \
   --index human-t2t-hla.argos-bacteria-985_rs-viral-202401_ml-phage-202401 > $BASE.json;
 ```
+
+The output file is a report in JSON format:
+
+```json
+[
+    {
+        "version": "1.1.0",
+        "aligner": "bowtie2",
+        "index": "human-t2t-hla.argos-bacteria-985_rs-viral-202401_ml-phage-202401",
+        "options": [],
+        "fastq1_in_name": "ERR2619722_1.fastq.gz",
+        "fastq1_in_path": "/Volumes/Research-Groups/CoreBioInfo/projects/biobackery-training/lokmer_2019_cameroon/raw_reads/ERR2619722_1.fastq.gz",
+        "fastq1_out_name": "ERR2619722_1.clean_1.fastq.gz",
+        "fastq1_out_path": "reads/ERR2619722_1.clean_1.fastq.gz",
+        "reads_in": 35549326,
+        "reads_out": 35529516,
+        "reads_removed": 19810,
+        "reads_removed_proportion": 0.00056,
+        "fastq2_in_name": "ERR2619722_2.fastq.gz",
+        "fastq2_in_path": "/Volumes/Research-Groups/CoreBioInfo/projects/biobackery-training/lokmer_2019_cameroon/raw_reads/ERR2619722_2.fastq.gz",
+        "fastq2_out_name": "ERR2619722_2.clean_2.fastq.gz",
+        "fastq2_out_path": "reads/ERR2619722_2.clean_2.fastq.gz"
+    }
+]
+```
+while in the output directory, you will find the cleed reads like:
+
+* ERR2619722_1.clean_1.fastq.gz
+* ERR2619722_2.clean_2.fastq.gz
 
 ## Clean multiple samples
 
