@@ -25,11 +25,7 @@ Submission    |
 Submitted by  |  
  
 * [Paper](https://pubmed.ncbi.nlm.nih.gov/30726303/)
-* Project with [56 samples](https://www.ebi.ac.uk/ena/browser/view/PRJEB27005)
+* Project with [57 samples](https://www.ebi.ac.uk/ena/browser/view/PRJEB27005)
 * [CSV list](lokmer-list.md)
 
-### 
-
-* [Paper]()
-* Project with [57 samples]()
-* [CSV list](list.md)
+ 
