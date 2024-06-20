@@ -75,7 +75,7 @@
     chmod u+w /hpc-home/tiwari/miniconda3/envs/humann3_env/lib/R/library
     conda install -y -c biobakery humann
     ```
-5. **To test installtion:**
+5. **To test installation:**
     ```sh
     humann --version
     humann_test
