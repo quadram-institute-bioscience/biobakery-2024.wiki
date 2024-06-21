@@ -16,9 +16,6 @@
     
     ## initialize your newly-installed Miniconda
     ~/miniconda3/bin/conda init bash
-    
-    ## If installing on HPC run
-    source ~/.bashrc
     ```
 2. **Create a conda environment for MetaPhlAn 4**:
     ```sh
@@ -28,7 +25,6 @@
 
 3. **Install MetaPhlAn 4 using conda**:
     ```sh
-    ## On Linux-Virtual machine (VM)
     conda install -c bioconda -c conda-forge metaphlan -y
     ```
 4. **To test installtion:**
@@ -53,7 +49,6 @@
 
 3. **Install HUMAnN 3 using conda**:
     ```sh
-    ## On Linux-Virtual machine (VM)
     conda install -y -c biobakery human
     ```
 
