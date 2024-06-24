@@ -12,4 +12,8 @@ Training materials for a short BioBakery workshop organised at the [Quadram Inst
 
 ### Executing
 * [Running bioBackery from the HPC](BioBackery-HPC.md)
-* [nf-core/taxprofiler](Taxprofiler.md)
+* [nf-core/taxprofiler](Taxprofiler.md) - a standardised pipeline to run multiple profilers
+
+### Tinkering
+
+* [Playground](Playground.md) - testing profilers with small datasets
