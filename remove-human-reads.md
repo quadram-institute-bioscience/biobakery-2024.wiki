@@ -115,4 +115,4 @@ We provide a script to generate a table starting from a set of JSON files:
 
 ## NBI HPC
 
-* See [Running Hostile in the HPC](Hostile_HPC)
+* See [Running Hostile in the HPC](Using-Hostile-on-the-HPC)
