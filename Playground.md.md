@@ -26,3 +26,13 @@ In the NBI cluster, you can find genomes, reads and kraken2, metaphlan4, humann3
 ```text
 /qib/platforms/Informatics/outgoing/workshops/biobakery/playground/
 ```
+
+This directory contains:
+
+- data: input FASTA files (genomes)
+- simulation: systematic fragments (FASTQ)
+- kraken2: profiling of both reads and genomes using the "Standard" database
+- bracken: recalibrated Kraken
+- metaphlan4
+- humann_3.7
+
