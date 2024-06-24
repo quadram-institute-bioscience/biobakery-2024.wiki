@@ -10,7 +10,7 @@ Complete documentation for MetaphlAn4 can be found in the [Biokakery wiki](https
 
 ### MetaphlAn4 installation
 
-MetaphlAn4 is installed on the QIB HPC system in several version. You can list the currently available packages using the NBI-slurm utility:
+MetaphlAn4 is installed on the QIB HPC system in several version. You can list the currently available packages using the [NBI-slurm utility](https://metacpan.org/dist/NBI-Slurm):
 
 ```
 source package nbi-slurm
