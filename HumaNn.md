@@ -23,9 +23,12 @@ If you don't find the specific version of the tool you want to use, you can inst
 
 The reference databases are downloaded and shared for everyone to use by the core bioinformatics: 
 
-MPA : /qib/platforms/Informatics/databases/humann_db/mpa/mpa_vOct22_CHOCOPhlAnSGB_202212
-HUMANN nt : /qib/platforms/Informatics/databases/humann_db/2023/chocophlan
-HUMANN prot: /qib/platforms/Informatics/databases/humann_db/uniref
+* MPA
+  * /qib/platforms/Informatics/databases/humann_db/mpa/mpa_vOct22_CHOCOPhlAnSGB_202212
+* HUMANN not
+  * /qib/platforms/Informatics/databases/humann_db/2023/chocophlan
+* HUMANN prot
+  * /qib/platforms/Informatics/databases/humann_db/uniref
 
 If you can't find your database of interest, don't hesitate to contact us, and we'll download it for you!
 
