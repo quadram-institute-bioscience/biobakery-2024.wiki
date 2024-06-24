@@ -36,7 +36,7 @@ If you can't find your database of interest, don't hesitate to contact us, and w
 
 Humann can be run after QC and human read removal (see this tutorial) on your fastq files as follows:
 
-```
+```bash
 source package e59dcdcb-efe4-4b6c-90fc-f35899b7e1a2 # Humann3.8
 MPA="/qib/platforms/Informatics/databases/humann_db/mpa/mpa_vOct22_CHOCOPhlAnSGB_202212"
 HUMANN_NUC="/qib/platforms/Informatics/databases/humann_db/2023/chocophlan"
@@ -63,7 +63,7 @@ humann_renorm_table --input ${HUMANN_TABLE} --output cpm_${HUMANN_TABLE} --units
 
 You can merge the per-sample gene family abundance/pathway abundance outputs into a single table using the script humann_join_tables:
 
-```
+```bash
 humann_join_tables -i ${HUMANN_DIR} -o ${OUTPUT_DIR} --file_name genefamilies
 ```
 
