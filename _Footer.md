@@ -1,0 +1,1 @@
+[Core Bioinformatics: Workshops 2024](https://quadram-institute-bioscience.github.io/workshops-2024/)
