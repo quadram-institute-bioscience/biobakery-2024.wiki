@@ -14,7 +14,7 @@ MetaphlAn4 is installed on the QIB HPC system in several version. You can list t
 
 ```
 source package nbi-slurm
-shelf --refresh metaphlan
+shelf metaphlan
 ```
 
 If you don't find the specific version of the tool you want to use, you can install MetaphlAn for yourself using [the following instructions](https://github.com/quadram-institute-bioscience/biobackery-2024/wiki/How-to-Install-Metaphlan4-and-Humann3-using-Conda)
