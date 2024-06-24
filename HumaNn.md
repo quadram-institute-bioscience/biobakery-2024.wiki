@@ -10,7 +10,7 @@ Complete documentation for Humann3 can be found in the [Biokakery wiki](https://
 
 ### Humann3 installation
 
-Humann3 is installed on the QIB HPC system in several version. You can list the currently available packages using the NBI-slurm utility:
+Humann3 is installed on the QIB HPC system in several version. You can list the currently available packages using the [NBI-slurm utility](https://metacpan.org/dist/NBI-Slurm):
 
 ```
 source package nbi-slurm
