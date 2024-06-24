@@ -14,7 +14,7 @@ Humann3 is installed on the QIB HPC system in several version. You can list the 
 
 ```
 source package nbi-slurm
-shelf --refresh humann
+shelf humann
 ```
 
 If you don't find the specific version of the tool you want to use, you can install Humann for yourself using [the following instructions](https://github.com/quadram-institute-bioscience/biobackery-2024/wiki/How-to-Install-Metaphlan4-and-Humann3-using-Conda)
