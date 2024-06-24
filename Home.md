@@ -9,3 +9,7 @@ Training materials for a short BioBakery workshop organised at the [Quadram Inst
 * [Human reads removal](remove-human-reads) - removing human reads
 * [MetaPhlAn](MetaPhlAn) - taxonomic classification of reads using clade-specific markers
 * [HuMANN](HumaNn) - functional profiling of metagenomics reads
+
+### Executing
+* [Running bioBackery from the HPC](BioBackery-HPC.md)
+* [nf-core/taxprofiler](Taxprofiler.md)
