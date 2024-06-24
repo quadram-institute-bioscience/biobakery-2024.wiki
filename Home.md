@@ -5,6 +5,6 @@ Training materials for a short BioBackery workshop organised at the [Quadram Ins
 
 * [Datasets](datasets) - public datasets you can download and analyse yourself
 
-* [Human reads removal](Removing human reads using Hostile) - removing human reads
+* [Human reads removal](Hostile) - removing human reads
 * [MetaPhlAn](MetaPhlAn) - taxonomic classification of reads using clade-specific markers
 * [HuMANN](HumaNn.md) - functional profiling of metagenomics reads
