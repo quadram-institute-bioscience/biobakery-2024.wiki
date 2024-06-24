@@ -5,6 +5,6 @@ Training materials for a short BioBakery workshop organised at the [Quadram Inst
 
 * [Datasets](datasets) - public datasets you can download and analyse yourself
 
-* [Human reads removal](remove_host.md) - removing human reads
+* [Human reads removal](remove-human-reads) - removing human reads
 * [MetaPhlAn](MetaPhlAn) - taxonomic classification of reads using clade-specific markers
-* [HuMANN](HumaNn.md) - functional profiling of metagenomics reads
+* [HuMANN](HumaNn) - functional profiling of metagenomics reads
