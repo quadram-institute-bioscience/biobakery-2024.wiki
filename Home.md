@@ -1,6 +1,6 @@
 ## BioBackery
 
-Training materials for a short BioBackery workshop organised at the [Quadram Institute Bioscience](https://quadram.ac.uk) in June 2024.
+Training materials for a short BioBakery workshop organised at the [Quadram Institute Bioscience](https://quadram.ac.uk) in June 2024.
 
 
 * [Datasets](datasets) - public datasets you can download and analyse yourself
