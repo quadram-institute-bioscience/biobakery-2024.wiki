@@ -1,6 +1,6 @@
 # What is Humann
 
-[Humann](https://github.com/biobakery/biobakery/wiki/humann3) is a computational profiler allowing users to estimate the abundance of microbial metabolic pathways and gene families from metagenomic or metatranscriptomic sequencing data.
+[Humann](https://github.com/biobakery/humann) is a computational profiler allowing users to estimate the abundance of microbial metabolic pathways and gene families from metagenomic or metatranscriptomic sequencing data.
 
 # Running Humann3
 
