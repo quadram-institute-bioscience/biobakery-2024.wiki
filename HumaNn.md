@@ -66,6 +66,6 @@ humann_join_tables -i ${HUMANN_DIR} -o ${OUTPUT_DIR} --file_name genefamilies
 
 ## Analysing Humann output
 
-An example of analysing the output of Metaphlan4 using R :
+An example of analysing the output of Humann3 using R :
 
 * [PINGU Dataset Analysis](https://github.com/quadram-institute-bioscience/biobackery-2024/blob/main/r-notebooks/Pingu/README.md)
