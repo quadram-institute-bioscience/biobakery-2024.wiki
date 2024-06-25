@@ -11,7 +11,7 @@ Training materials for a short BioBakery workshop organised at the [Quadram Inst
 * [HuMANN](HumaNn) - functional profiling of metagenomics reads
 
 ### Executing
-* [Running bioBackery from the HPC](BioBackery-HPC.md)
+* [Running bioBakery from the HPC](BioBakery-HPC.md)
 * [nf-core/taxprofiler](Taxprofiler.md) - a standardised pipeline to run multiple profilers
 
 ### Tinkering
