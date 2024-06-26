@@ -36,7 +36,7 @@ usage: metaphlan --input_type {fastq,fasta,bowtie2out,sam} [--force] [--bowtie2d
 ```
 metaphlan reads.fastq \​
     --input_type fastq \​
-    -o reads-50k_profile.txt \​
+    -o profile.txt \​
     --bowtie2db /qib/platforms/Informatics/databases/metaphlan4/ \​
     --offline \​
     --unclassified_estimation -t rel_ab
