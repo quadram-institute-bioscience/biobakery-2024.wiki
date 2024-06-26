@@ -15,21 +15,6 @@ source package metaphlan__4.1.1
 3. **For help**
 ```sh
 metaphlan --help
-usage: metaphlan --input_type {fastq,fasta,bowtie2out,sam} [--force] [--bowtie2db METAPHLAN_BOWTIE2_DB] [-x INDEX]
-                 [--bt2_ps BowTie2 presets] [--bowtie2_exe BOWTIE2_EXE] [--bowtie2_build BOWTIE2_BUILD]
-                 [--bowtie2out FILE_NAME] [--min_mapq_val MIN_MAPQ_VAL] [--no_map] [--tmp_dir] [--tax_lev TAXONOMIC_LEVEL]
-                 [--min_cu_len] [--min_alignment_len] [--add_viruses] [--ignore_eukaryotes] [--ignore_bacteria]
-                 [--ignore_archaea] [--ignore_ksgbs] [--ignore_usgbs] [--stat_q] [--perc_nonzero]
-                 [--ignore_markers IGNORE_MARKERS] [--avoid_disqm] [--stat] [-t ANALYSIS TYPE] [--nreads NUMBER_OF_READS]
-                 [--pres_th PRESENCE_THRESHOLD] [--clade] [--min_ab] [--profile_vsc] [--vsc_out VSC_OUT]
-                 [--vsc_breadth VSC_BREADTH] [-o output file] [--sample_id_key name] [--use_group_representative]
-                 [--sample_id value] [-s sam_output_file] [--legacy-output] [--CAMI_format_output]
-                 [--unclassified_estimation] [--mpa3] [--biom biom_output] [--mdelim mdelim] [--nproc N]
-                 [--subsampling SUBSAMPLING] [--subsampling_output SUBSAMPLING_OUTPUT]
-                 [--subsampling_paired SUBSAMPLING_PAIRED] [-1 FORWARD_READS] [-2 REVERSE_READS] [--mapping_subsampling]
-                 [--subsampling_seed SUBSAMPLING_SEED] [--install] [--offline] [--force_download]
-                 [--read_min_len READ_MIN_LEN] [-v] [-h]
-                 [INPUT_FILE] [OUTPUT_FILE]
 ```
 
 4.  **Run metaphlan**
@@ -43,12 +28,51 @@ metaphlan reads.fastq \​
 ```
 > `reads.fastq`: input file
 `--input_type`: input file-type {fastq,fasta,bowtie2out,sam}  
-`-o`: output file  
+`-o`: output file name
 `--bowtie2db`: Metaphlan database  
 `--offline`: to run offline, MetaPhlAn will not check for new database updates.  
 `--unclassified_estimation`: To get unclassified reads  
 `-t`: Type of analysis to perform (`rel_ab`: profiling a metagenome in terms of relative abundances)
 
 For further help: [Biobakery: Metaphlan-4](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-4)
+
+
+### HuMANN3
+
+1. **Required inputs:**
+- **Reads-file** (single-end or paired-end)
+> Note: Metaphlan does not use paired-end information​. As a result, the best way to use paired-end sequencing data with Metaphlan4 is to concatenate forward and reverse reads into a single FASTA or FASTQ file.
+
+- **Database**:
+* bowtie2db:`/qib/platforms/Informatics/transfer/outgoing/databases/metaphlan3/201901-v30​`
+* nucleotide-database: `/qib/platforms/Informatics/transfer/outgoing/databases/humann_db/2022/chocophlan`
+* protein-database: `/qib/platforms/Informatics/transfer/outgoing/databases/humann_db/2022/uniref`
+
+2. **Load metaphlan4**
+```sh
+source package e59dcdcb-efe4-4b6c-90fc-f35899b7e1a2
+```
+
+3. **For help**
+```sh
+humann --help
+```
+
+4. **Run humann**
+```sh
+humann --input reads.fastq \​
+  --input-format fastq -o reads-50k \​
+  --metaphlan-options="-t rel_ab​ -–bowtie2db /qib/platforms/Informatics/transfer/outgoing/databases/metaphlan3/201901-v30 –-index mpa_v30_CHOCOPhlAn_201901" \​
+  --nucleotide-database /qib/platforms/Informatics/transfer/outgoing/databases/humann_db/2022/chocophlan \​
+  --protein-database /qib/platforms/Informatics/transfer/outgoing/databases/humann_db/2022/uniref \
+  --search-mode uniref90 \​
+  –threads 16 
+```
+
+> For further help [Biobakey: HuMANN](https://github.com/biobakery/biobakery/wiki/humann3)
+
+
+
+
 
 
