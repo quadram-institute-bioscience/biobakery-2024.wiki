@@ -1,4 +1,4 @@
-> Instructions on how to install on your local (Linux) machine. For HPC use, see [here](BioBakery HPC.md)
+> Instructions on how to install on your local (Linux) machine. For HPC use, see [here](BioBakery-HPC.md)
 
 
 ## Prerequisites
