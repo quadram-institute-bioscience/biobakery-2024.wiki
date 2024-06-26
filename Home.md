@@ -1,4 +1,4 @@
-## BioBackery
+## BioBakery
 
 Training materials for a short BioBakery workshop organised at the [Quadram Institute Bioscience](https://quadram.ac.uk) in June 2024.
 
