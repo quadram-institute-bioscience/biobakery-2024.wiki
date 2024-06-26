@@ -1,3 +1,6 @@
+> Instructions on how to install on your local (Linux) machine. For HPC use, see [here](BioBakery HPC.md)
+
+
 ## Prerequisites
 - Conda (Miniconda or Anaconda): How to install on linux [instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 - Python 3.7 or higher
