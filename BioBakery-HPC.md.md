@@ -1,59 +1,54 @@
-## Prerequisites
-- Conda (Miniconda or Anaconda): How to install on linux [instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
-- Python 3.7 or higher
-- Access to the internet for downloading packages and databases.
+## How to run on HPC (offline mode)
 
-## Installing MetaPhlAn 4
+### Metaphlan4
+1. **Required inputs:**
+- **Reads-file** (single-end or paired-end)
+> Note: Metaphlan does not use paired-end information​. As a result, the best way to use paired-end sequencing data with Metaphlan4 is to concatenate forward and reverse reads into a single FASTA or FASTQ file.
 
-### Using conda
+- **Database**:
+`METAPHLAN_BOWTIE2_DB=/qib/platforms/Informatics/databases/metaphlan4/`
 
-1. **Install conda** (if not already installed)[instructions](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
-    ```sh
-    mkdir -p ~/miniconda3
-    wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda3/miniconda.sh
-    bash ~/miniconda3/miniconda.sh -b -u -p ~/miniconda3
-    rm -rf ~/miniconda3/miniconda.sh
-    
-    ## initialize your newly-installed Miniconda
-    ~/miniconda3/bin/conda init bash
-    ```
-2. **Create a conda environment for MetaPhlAn 4**:
-    ```sh
-    conda create -y -n metaphlan4_env python=3.8
-    conda activate metaphlan4_env
-    ```
+2. **Load metaphlan4**
+```sh
+source package metaphlan__4.1.1
+```
+3. **For help**
+```sh
+metaphlan --help
+usage: metaphlan --input_type {fastq,fasta,bowtie2out,sam} [--force] [--bowtie2db METAPHLAN_BOWTIE2_DB] [-x INDEX]
+                 [--bt2_ps BowTie2 presets] [--bowtie2_exe BOWTIE2_EXE] [--bowtie2_build BOWTIE2_BUILD]
+                 [--bowtie2out FILE_NAME] [--min_mapq_val MIN_MAPQ_VAL] [--no_map] [--tmp_dir] [--tax_lev TAXONOMIC_LEVEL]
+                 [--min_cu_len] [--min_alignment_len] [--add_viruses] [--ignore_eukaryotes] [--ignore_bacteria]
+                 [--ignore_archaea] [--ignore_ksgbs] [--ignore_usgbs] [--stat_q] [--perc_nonzero]
+                 [--ignore_markers IGNORE_MARKERS] [--avoid_disqm] [--stat] [-t ANALYSIS TYPE] [--nreads NUMBER_OF_READS]
+                 [--pres_th PRESENCE_THRESHOLD] [--clade] [--min_ab] [--profile_vsc] [--vsc_out VSC_OUT]
+                 [--vsc_breadth VSC_BREADTH] [-o output file] [--sample_id_key name] [--use_group_representative]
+                 [--sample_id value] [-s sam_output_file] [--legacy-output] [--CAMI_format_output]
+                 [--unclassified_estimation] [--mpa3] [--biom biom_output] [--mdelim mdelim] [--nproc N]
+                 [--subsampling SUBSAMPLING] [--subsampling_output SUBSAMPLING_OUTPUT]
+                 [--subsampling_paired SUBSAMPLING_PAIRED] [-1 FORWARD_READS] [-2 REVERSE_READS] [--mapping_subsampling]
+                 [--subsampling_seed SUBSAMPLING_SEED] [--install] [--offline] [--force_download]
+                 [--read_min_len READ_MIN_LEN] [-v] [-h]
+                 [INPUT_FILE] [OUTPUT_FILE]
+```
 
-3. **Install MetaPhlAn 4 using conda**:
-    ```sh
-    conda install -c bioconda -c conda-forge metaphlan -y
-    ```
-4. **To test installtion:**
-    ```sh
-    metaphlan --version
-    ```
-# Installing HUMAnN 3.0
+4.  **Run metaphlan**
+```
+metaphlan reads.fastq \​
+    --input_type fastq \​
+    -o reads-50k_profile.txt \​
+    --bowtie2db /qib/platforms/Informatics/databases/metaphlan4/ \​
+    --offline \​
+    --unclassified_estimation -t rel_ab
+```
+> `reads.fastq`: input file
+`--input_type`: input file-type {fastq,fasta,bowtie2out,sam}  
+`-o`: output file  
+`--bowtie2db`: Metaphlan database  
+`--offline`: to run offline, MetaPhlAn will not check for new database updates.  
+`--unclassified_estimation`: To get unclassified reads  
+`-t`: Type of analysis to perform (`rel_ab`: profiling a metagenome in terms of relative abundances)
 
-### Using conda
+For further help: [Biobakery: Metaphlan-4](https://github.com/biobakery/MetaPhlAn/wiki/MetaPhlAn-4)
 
-1. **Install conda** (if not installed).
 
-2. **Create a conda environment for HUMAnN 3.0**:
-    ```sh
-    conda create -y -n humann3_env python=3.8
-    conda activate humann3_env
-    conda config --add channels defaults
-    conda config --add channels bioconda
-    conda config --add channels conda-forge
-    conda config --add channels biobakery
-    ```
-
-3. **Install HUMAnN 3 using conda**:
-    ```sh
-    conda install -y -c biobakery human
-    ```
-
-5. **To test installation:**
-    ```sh
-    humann --version
-    humann_test
-    ```
